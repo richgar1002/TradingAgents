@@ -31,6 +31,10 @@ DEFAULT_CONFIG = {
     # Output language for analyst reports and final decision
     # Internal agent debate stays in English for reasoning quality
     "output_language": "English",
+    # Parallel analyst execution: if True, all 4 analysts run concurrently.
+    # Reduces wall-clock time significantly (approx 4x speedup) at the cost of
+    # slightly higher API token usage since each analyst starts from fresh context.
+    "parallel_analysts": False,
     # Debate and discussion settings
     "max_debate_rounds": 1,
     "max_risk_discuss_rounds": 1,

@@ -49,6 +49,11 @@ class AgentState(MessagesState):
 
     sender: Annotated[str, "Agent that sent this message"]
 
+    # parallel analyst phase
+    analyst_name: Annotated[
+        str, "Name of the analyst node executing (market/social/news/fundamentals)"
+    ] = ""
+
     # research step
     market_report: Annotated[str, "Report from the Market Analyst"]
     sentiment_report: Annotated[str, "Report from the Social Media Analyst"]
